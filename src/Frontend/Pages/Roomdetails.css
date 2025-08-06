@@ -1,0 +1,365 @@
+.roomdetails-root {
+  width: 100%;
+  min-height: 100vh;
+  background: #FBFFFE;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
+  position: relative;
+}
+
+.roomdetails-sidebar {
+  width: 398px;
+  min-height: 900px;
+  background: #FCFFFE;
+  box-shadow: 0px 8px 16px rgba(4, 6.6, 12.2, 0.10);
+  border-radius: 15px;
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 32px 24px;
+}
+
+.sidebar-section {
+  margin-bottom: 32px;
+}
+
+.sidebar-title {
+  text-align: center;
+  color: #14213D;
+  font-size: 20px;
+  font-family: 'Rubik', sans-serif;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.advanced-search-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.form-select,
+.form-input {
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid #3772FF;
+  font-size: 16px;
+  font-family: 'Rubik', sans-serif;
+  color: #14213D;
+  width: 100%;
+  background: #fff;
+}
+
+.form-keywords-label {
+  color: #5889FF;
+  font-size: 16px;
+  font-family: 'Rubik', sans-serif;
+  margin-right: 8px;
+}
+
+.form-search-btn {
+  padding: 8px 24px;
+  background: #14213D;
+  color: #FBFFFE;
+  border-radius: 24px;
+  border: none;
+  font-size: 16px;
+  font-family: 'Rubik', sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 24px;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #111C33;
+  font-size: 20px;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.roomdetails-main {
+  width: 853px;
+  background: #FCFFFE;
+  box-shadow: 0px 8px 16px rgba(4, 6.6, 12.2, 0.10);
+  border-radius: 15px;
+  margin-top: 32px;
+  padding: 48px 24px 24px 24px;
+  position: relative;
+  min-height: 2000px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.roomdetails-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+}
+
+.roomdetails-title-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.roomdetails-title {
+  color: #14213D;
+  font-size: 20px;
+  font-family: 'Rubik', sans-serif;
+  font-weight: 700;
+  flex-direction: row;
+}
+
+.roomdetails-location {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #1C3980;
+  font-size: 13px;
+  font-family: 'Rubik', sans-serif;
+}
+
+.location-icon {
+  width: 12px;
+  height: 16px;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.roomdetails-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #FCB239;
+  font-size: 13px;
+  font-family: 'Rubik', sans-serif;
+}
+
+.star {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.roomdetails-reviews {
+  color: #1C3980;
+  font-size: 13px;
+  font-family: 'Rubik', sans-serif;
+  margin-left: 8px;
+}
+
+
+.roomdetails-price {
+  display: flex;
+  position: absolute;
+  right: 50px;
+  top: 0;
+  align-items: center;
+  gap: 2px;
+  color: #D2880E;
+  font-size: 16px;
+  font-family: 'Rubik', sans-serif;
+  font-weight: 700;
+}
+
+.price-currency {
+  font-weight: 500;
+}
+
+.price-period {
+  font-size: 13px;
+  font-weight: 500;
+  color: #14213D;
+}
+
+.book-btn {
+  position: absolute;
+  right: 40px;
+  top: 30px;
+  padding: 8px 48px;
+  justify-content: right;
+  align-items: flex-end;
+  background: #14213D;
+  color: #FEFFFF;
+  border-radius: 24px;
+  border: none;
+  font-size: 16px;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  width: 30%;
+}
+
+.roomdetails-gallery {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.main-image img {
+  width: 351px;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0px 8px 16px rgba(4, 6.6, 12.2, 0.10);
+}
+
+.side-images {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.side-images img {
+  width: 197px;
+  height: 208px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0px 8px 16px rgba(4, 6.6, 12.2, 0.10);
+}
+
+.straight-line {
+  width: 793px;
+  height: 0;
+  outline: 1px #14213D solid;
+  outline-offset: -0.50px;
+  margin-bottom: 8px; /* Add this line or reduce value */
+}
+
+.roomdetails-section {
+  margin-top: 0;      /* Add this line */
+  margin-bottom: 2px; /* Keep as is or adjust as needed */
+  text-align: left; /* Ensure left alignment */
+  justify-content: left; /* Ensure left alignment */
+  align-items: flex-start;
+}
+
+.section-front {
+  color: #1C3980;
+  font-size: 25px;
+  font-family: 'Rubik', sans-serif;
+  font-weight: 700;
+  margin-bottom: 2px;
+  text-align: left; /* Ensure left alignment */
+}
+
+.section-content {
+  color: #14213D;
+  font-size: 16px;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 400;
+  margin-bottom: 12px;
+  text-align: left; /* Ensure left alignment */
+}
+
+.amenities-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #14213D;
+  font-size: 16px;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 600;
+  text-align: left; /* Ensure left alignment */
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.review-row {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.review-details {
+  width: 468px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.review-author {
+  color: #D2880E;
+  font-size: 16px;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.review-text {
+  color: #14213D;
+  font-size: 16px;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.review-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  position: absolute;
+  right: 20px;
+  
+}
+
+.review-score {
+  width: 21px;
+  color: #14213D;
+  font-size: 13px;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  line-height: 16px;
+}
+
+.review-stars {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.star {
+  width: 14px;
+  height: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+}
+
+.see-more-btn {
+  width: 194px;
+  padding: 8px 24px;
+  border-radius: 24px;
+  border: 2px solid #14213D;
+  background: #fff;
+  color: #14213D;
+  font-size: 16px;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  margin: 32px;
+}

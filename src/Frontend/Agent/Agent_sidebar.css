@@ -1,0 +1,155 @@
+.agent-sidebar {
+  width: 273px;
+  height: 100%;
+  background: #14213D;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.agent-sidebar-top {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+}
+
+.agent-sidebar-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Rubik', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.apart-logo {
+  color: #fff;
+}
+
+.mate-logo {
+  color: #3772FF;
+}
+
+.agent-sidebar-avatar {
+  width: 86px;
+  height: 86px;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.agent-sidebar-avatar-bg {
+  width: 71.67px;
+  height: 32.25px;
+  position: absolute;
+  left: 7.17px;
+  top: 25.08px;
+  background: #FCA311;
+  border-radius: 8px;
+}
+
+.agent-sidebar-menu {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.agent-sidebar-menu-item {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-left: 48px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #FBFFFE;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.agent-sidebar-menu-item.active {
+  background: #3772FF;
+}
+
+.agent-sidebar-menu-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.agent-sidebar-bottom {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.agent-sidebar-user {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.agent-sidebar-user-img {
+  width: 96px;
+  height: 96px;
+  outline: 1px #3772FF solid;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.agent-sidebar-user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.agent-sidebar-user-name {
+  color: #3772FF;
+  font-size: 20px;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+}
+
+.agent-sidebar-user-role {
+  color: #FBFFFE;
+  font-size: 20px;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: center;
+}
+
+.agent-sidebar-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+}
+
+.agent-sidebar-action-btn {
+  padding: 12px;
+  border-radius: 5px;
+  outline: 2px #FBFFFE solid;
+  background: none;
+  border: none;
+  cursor: pointer;
+}

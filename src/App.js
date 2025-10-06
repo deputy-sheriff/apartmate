@@ -15,7 +15,7 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<With />}>
-          <Route path="LandingPage" element={<LandingPage />} />
+          <Route path="/" element={<LandingPage />} />
           <Route path="Searchpage" element={<Searchpage />} />
           <Route path="Roomdetails" element={<Roomdetails />} />
           <Route path="Roommate" element={<Roommate />} />

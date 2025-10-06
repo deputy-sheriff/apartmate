@@ -1,10 +1,11 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import './Navbar.css';
 
 const Navbar = () => {
   const navigate = useNavigate();
   const location = useLocation();
+  const [menuOpen, setMenuOpen] = useState(false);
 
   const getActive = (path) => {
     return location.pathname === path ? "navbar-link active" : "navbar-link";
@@ -23,6 +24,13 @@ const Navbar = () => {
           <span className="mate">Mate</span>
         </div>
       </div>
+      {/* Hamburger menu for mobile */}
+      <div className="navbar-hamburger" onClick={() => setMenuOpen(!menuOpen)}>
+        <div className="bar"></div>
+        <div className="bar"></div>
+        <div className="bar"></div>
+      </div>
+      {/* Desktop links */}
       <div className="navbar-links">
         <div className={getActive("/LandingPage")} onClick={() => navigate("/LandingPage")}>Home</div>
         <div className={getActive("/Searchpage")} onClick={() => navigate("/Searchpage")}>Apartments</div>
@@ -32,6 +40,15 @@ const Navbar = () => {
       <div className="navbar-get-started">
         <div className="get-started-text">Get Started</div>
       </div>
+      {/* Mobile menu */}
+      {menuOpen && (
+        <div className="navbar-mobile-menu">
+          <div className={getActive("/LandingPage")} onClick={() => {navigate("/LandingPage"); setMenuOpen(false);}}>Home</div>
+          <div className={getActive("/Searchpage")} onClick={() => {navigate("/Searchpage"); setMenuOpen(false);}}>Apartments</div>
+          <div className={getActive("/Roommate")} onClick={() => {navigate("/Roommate"); setMenuOpen(false);}}>Find Roommate</div>
+          <div className={getActive("/agent/listing")} onClick={() => {navigate("/agent/listing"); setMenuOpen(false);}}>Add Listing</div>
+        </div>
+      )}
     </div>
   );
 };

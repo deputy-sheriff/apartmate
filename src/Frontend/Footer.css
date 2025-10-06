@@ -105,3 +105,73 @@
 .footer-social-icon:hover {
   background: #14213D;
 }
+
+/* Add to Footer.css for mobile responsiveness */
+
+@media (max-width: 900px) {
+  .footer-root {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px 12px 24px 12px;
+    gap: 28px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .footer-about,
+  .footer-contact,
+  .footer-links,
+  .footer-social {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 12px 0;
+    padding: 0;
+    text-align: left;
+  }
+  .footer-title {
+    font-size: 17px;
+    margin-bottom: 8px;
+  }
+  .footer-desc {
+    font-size: 14px;
+    line-height: 20px;
+    margin-bottom: 8px;
+  }
+  .footer-contact-list,
+  .footer-links {
+    font-size: 14px;
+    gap: 8px;
+    display: flex;
+    flex-direction: column;
+  }
+  .footer-link {
+    padding: 6px 0;
+  }
+  .footer-social-icons {
+    gap: 16px;
+    margin-top: 8px;
+  }
+  .footer-social-icon svg {
+    width: 28px;
+    height: 28px;
+  }
+  .footer-copyright {
+    font-size: 13px;
+    margin-top: 10px;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 500px) {
+  .footer-root {
+    padding: 24px 4px 16px 4px;
+    gap: 18px;
+  }
+  .footer-title {
+    font-size: 15px;
+  }
+  .footer-desc,
+  .footer-contact-list,
+  .footer-links {
+    font-size: 13px;
+  }
+}

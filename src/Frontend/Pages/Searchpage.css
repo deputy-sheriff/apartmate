@@ -325,3 +325,111 @@
   font-weight: 500;
   line-height: 24px;
 }
+
+/* Add to Searchpage.css for mobile responsiveness */
+
+@media (max-width: 900px) {
+  .searchpage-root {
+    flex-direction: column;
+    padding: 0 12px;
+  }
+  .searchpage-main {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 4px 24px 4px;
+    box-sizing: border-box;
+  }
+  .searchpage-listings {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    width: 100%;
+    align-items: stretch;
+    justify-items: center;
+    margin: 0 auto;
+  }
+  .listing-card {
+    width: 100%;
+    max-width: 180px;
+    min-width: 0;
+    margin: 0;
+    border-radius: 14px;
+    padding: 8px 4px 16px 4px;
+    box-sizing: border-box;
+    background: #FBFFFE;
+    box-shadow: 0px 4px 12px rgba(4, 6.6, 12.2, 0.10);
+    outline: 1.5px solid #3772FF;
+    outline-offset: -1.5px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .listing-image {
+    height: 110px;
+  }
+  .listing-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .listing-details {
+    padding: 8px 4px;
+    font-size: 14px;
+    gap: 8px;
+  }
+  .listing-title-row {
+    flex-direction: column;
+    gap: 2px;
+    font-size: 15px;
+    align-items: flex-start;
+  }
+  .listing-location-row,
+  .listing-info-row {
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 13px;
+  }
+  .listing-more-btn {
+    width: 100%;
+    padding: 8px 0;
+    font-size: 14px;
+    border-radius: 7px;
+    position: static;
+    margin-top: 6px;
+  }
+  .searchpage-pagination {
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    padding: 16px 0;
+    margin: 0 auto;
+  }
+  .pagination-btn {
+    min-width: 36px;
+    font-size: 14px;
+    padding: 8px 0;
+    border-radius: 8px;
+  }
+  .pagination-dots {
+    font-size: 18px;
+    margin: 0 4px;
+  }
+}
+
+/* Extra small screens: 1 per row, more margin */
+@media (max-width: 600px) {
+  .searchpage-root {
+    padding: 0 4px;
+  }
+  .searchpage-main {
+    padding: 0 2px 16px 2px;
+  }
+  .searchpage-listings {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .listing-card {
+    max-width: 100%;
+  }
+}

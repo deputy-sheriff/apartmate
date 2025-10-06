@@ -663,3 +663,209 @@
   align-items: center;
   justify-content: center;
 }
+
+/* Add to the bottom of LandingPage.css for mobile responsiveness */
+
+@media (max-width: 900px) {
+  .landing-hero,
+  .roommate-section {
+    width: 98%;
+    border-radius: 24px;
+  }
+  .landing-hero-img,
+  .roommate-img,
+  .landing-hero-overlay,
+  .roommate-overlay {
+    border-radius: 24px;
+    height: 220px;
+  }
+  .landing-hero-title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+  .landing-hero-desc,
+  .roommate-desc {
+    width: 95%;
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .landing-search-section {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  .landing-search-card {
+    padding: 16px 8px;
+    border-radius: 16px;
+  }
+  .landing-search-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .landing-search-col {
+    gap: 16px;
+    width: 100%;
+  }
+  .landing-search-dropdown {
+    width: 100%;
+  }
+  .landing-search-dropdown-inner {
+    padding: 8px;
+  }
+  .landing-search-btn {
+    width: 100%;
+    padding: 8px 0;
+  }
+  .section-title,
+  .faq-title-group,
+  .reviews-title-group,
+  .featured-title-group {
+    width: 100%;
+    min-width: 0;
+  }
+  .apartmate-steps {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .apartmate-step {
+    width: 100%;
+    padding: 24px 8px;
+    border-radius: 16px;
+    gap: 24px;
+  }
+  .why-apartmate-features {
+    flex-direction: column;
+    padding: 0 8px;
+    gap: 16px;
+  }
+  .feature {
+    align-items: flex-start;
+  }
+  .featured-listings {
+    padding: 32px 0;
+    gap: 24px;
+  }
+  .featured-title-group {
+    width: 100%;
+    gap: 4px;
+  }
+  .featured-title {
+    width: 100%;
+    font-size: 18px;
+  }
+  .featured-universities {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .featured-listing-cards {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .listing-card {
+    width: 100%;
+    border-radius: 16px;
+    gap: 8px;
+  }
+  .listing-img {
+    width: 100%;
+    height: 160px;
+    border-radius: 16px;
+  }
+  .roommate-section {
+    margin: 32px auto;
+  }
+  .roommate-desc {
+    width: 95%;
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .roommate-btn {
+    width: 100%;
+    padding: 8px 0;
+    font-size: 14px;
+  }
+  .faq-section {
+    padding: 32px 0;
+    gap: 24px;
+  }
+  .faq-list {
+    gap: 8px;
+  }
+  .faq-card-btn {
+    max-width: 100%;
+    height: auto;
+    padding: 16px;
+    font-size: 16px;
+    border-radius: 12px;
+    gap: 12px;
+  }
+  .faq-card-text {
+    font-size: 16px;
+  }
+  .faq-card-icon {
+    width: 32px;
+    height: 32px;
+  }
+  .reviews-section {
+    padding: 32px 0;
+    gap: 24px;
+  }
+  .reviews-list {
+    flex-direction: column;
+    gap: 16px;
+    padding: 0 4px;
+  }
+  .review-card {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    border-radius: 16px;
+    padding: 16px;
+    gap: 4px;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 500px) {
+  .landing-hero-title,
+  .section-title-text,
+  .reviews-title,
+  .faq-title,
+  .featured-title {
+    font-size: 16px;
+    line-height: 22px;
+  }
+  .landing-hero-img,
+  .roommate-img,
+  .landing-hero-overlay,
+  .roommate-overlay {
+    height: 120px;
+  }
+}
+
+/* Add or update in LandingPage.css for mobile margins */
+
+@media (max-width: 900px) {
+  .landing-root,
+  .landing-hero,
+  .roommate-section,
+  .landing-search-section,
+  .featured-listings,
+  .faq-section,
+  .reviews-section {
+    margin-left: 12px;
+    margin-right: 12px;
+  }
+}
+
+@media (max-width: 500px) {
+  .landing-root,
+  .landing-hero,
+  .roommate-section,
+  .landing-search-section,
+  .featured-listings,
+  .faq-section,
+  .reviews-section {
+    margin-left: 4px;
+    margin-right: 4px;
+  }
+}
